@@ -1,4 +1,4 @@
-"""API de inventario del aula para Cloud Run.
+"""API de inventario para Cloud Run.
 
 Tres señales de observabilidad:
   - Logs estructurados (JSON por stdout) correlacionados con la traza de la petición.
