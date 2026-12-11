@@ -1,0 +1,7 @@
+fastapi==0.166.0
+uvicorn==0.54.0
+opentelemetry-sdk==1.46.1
+opentelemetry-instrumentation-fastapi==0.67b1
+opentelemetry-exporter-otlp-proto-http==1.46.1
+google-auth==2.63.4
+requests==2.34.2
